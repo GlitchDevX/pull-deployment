@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1](https://github.com/GlitchDevX/pull-deployment/compare/v0.1.0...v0.1.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* add flag to ignore dangling symlinks ([1b92e2b](https://github.com/GlitchDevX/pull-deployment/commit/1b92e2b6544b3a21fccfb7ec634096c55bd07247))
+* align tests with flag addition ([4abbc6e](https://github.com/GlitchDevX/pull-deployment/commit/4abbc6ecf29b02d33e2f8d720be9a5cda52d1c4f))
+
 ## 0.1.0 (2026-02-15)
 
 
