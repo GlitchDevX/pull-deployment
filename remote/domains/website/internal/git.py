@@ -26,4 +26,4 @@ def _pull_to_temp_dir(tmp_dir: str, branch_name: str, commit_sha: str, deploymen
   shutil.rmtree(f"{tmp_dir}/.git", ignore_errors=True)
 
 def _copy_to_target_dir(tmp_dir: str, target_dir: str):
-  shutil.copytree(f"{tmp_dir}/.temp-deployment", target_dir, dirs_exist_ok=True)
+  shutil.copytree(f"{tmp_dir}/.temp-deployment", target_dir, dirs_exist_ok=True, ignore_dangling_symlinks=True)
