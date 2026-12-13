@@ -56,7 +56,7 @@ def test_should_pull_temp_branch_without_access_token(mocker: MockerFixture, moc
     assert_git_subprocess_calls(mocker, mock_subprocess, given_branch_name, given_commit_sha)
     mock_rmtree.assert_called_once_with(TMP_TEST_DIR + "/.git", ignore_errors=True)
     mock_copytree.assert_called_once_with(TMP_TEST_DIR + "/.temp-deployment", given_deployment.target_dir,
-                                          dirs_exist_ok=True)
+                                          dirs_exist_ok=True, ignore_dangling_symlinks=True)
 
 
 def test_should_pull_temp_branch_with_access_token(mocker: MockerFixture, mock_subprocess, mock_tmp_dir, mock_copytree,
@@ -72,7 +72,7 @@ def test_should_pull_temp_branch_with_access_token(mocker: MockerFixture, mock_s
                                 remote="https://access_token@github.com/torvalds/linux")
     mock_rmtree.assert_called_once_with(TMP_TEST_DIR + "/.git", ignore_errors=True)
     mock_copytree.assert_called_once_with(TMP_TEST_DIR + "/.temp-deployment", given_deployment.target_dir,
-                                          dirs_exist_ok=True)
+                                          dirs_exist_ok=True, ignore_dangling_symlinks=True)
 
 
 def test_should_handle_non_existent_branch(mocker: MockerFixture, mock_subprocess, mock_tmp_dir, mock_copytree,
