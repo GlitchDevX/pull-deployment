@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/GlitchDevX/pull-deployment/compare/v0.1.1...v0.1.1) (2026-12-13)
+
+
+### Miscellaneous Chores
+
+* release 0.1.1 ([53e1849](https://github.com/GlitchDevX/pull-deployment/commit/53e184970f2c48ad805bbdd34a43916bee7da88e))
+
 ## [0.1.1](https://github.com/GlitchDevX/pull-deployment/compare/v0.1.0...v0.1.1) (2026-12-13)
 
 
