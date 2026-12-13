@@ -22,7 +22,7 @@ jobs:
       - name: Print Release Details
         continue-on-error: true
         run: |
-          echo "${{ toJson(steps.release-please.outputs) }}"
+          echo '${{ toJson(steps.release-please.outputs) }}'
 
   test-remote:
     runs-on: ubuntu-latest
@@ -52,7 +52,7 @@ jobs:
   build-and-push-remote:
     runs-on: ubuntu-latest
     needs: [ release-please, test-remote ]
-    if: ${{ needs.release-please.outputs.remote--release-created }}
+    if: ${{ needs.release-please.outputs.remote--releases_created }}
     timeout-minutes: 10
     defaults:
       run:
